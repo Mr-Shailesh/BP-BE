@@ -26,7 +26,9 @@
     "dotenv": "^16.3.1",
     "cors": "^2.8.5",
     "morgan": "^1.10.0",
-    "validator": "^13.11.0"
+    "validator": "^13.11.0",
+    "multer": "^1.4.5-lts.1",
+    "cloudinary": "^1.40.0"
   },
   "devDependencies": {
     "nodemon": "^3.0.1"
